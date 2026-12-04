@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b426e18b28c78258810054bcc5c951fa",
+    "content-hash": "6decc388e61f4a175fa7169d69efdcd6",
     "packages": [
         {
             "name": "adhocore/json-comment",
