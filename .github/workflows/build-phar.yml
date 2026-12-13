@@ -40,7 +40,7 @@ jobs:
 
       - name: Build standalone plugin PHAR with DevTools
         id: build
-        uses: AxolotlBucketLabs/DevTools@v4
+        uses: AxolotlBucketLabs/DevTools@latest
         with:
           project: .
           virions: virions
